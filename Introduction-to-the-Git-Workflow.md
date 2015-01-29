@@ -7,6 +7,7 @@ More advanced Git users may have more optimal workflow practices, and may deviat
 ## Microsoft Explorer Integration Git Install and Setup
 Required: 
 - [Git](http://git-scm.com/downloads) - make sure you have Git Bash and Git GUI
+
 Optional:
 - [Source Tree](http://www.sourcetreeapp.com/) - a free Git client for Windows/Mac. A much nicer GUI than Git’s bundled one.
 - [TortoiseGit](https://code.google.com/p/tortoisegit/) - an open source Windows Shell Interface to Git based on TortoiseSVN
