@@ -1,5 +1,3 @@
-# Introduction to the Git Workflow
-
 This documentation is written for users who have knowledge of source control systems, but limited exposure to Git and assumes the following:
 - the user has no write access to PTC-ALM/TortoiseSI and must fork this repository and submit pull requests to contribute to the PTC-ALM/TortoiseSI repository.
 - the user is working primarily with git through the command-line tools (although suggestions are given for GUI-based tools, the use of which can mostly be derived from the steps in this documentation). 
