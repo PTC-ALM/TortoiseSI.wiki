@@ -1,0 +1,22 @@
+Here are some registry keys used by the TortoiseSI integration what what they do:
+
+     HKCU\Software\TortoiseSI\LoadDllOnlyInExplorer
+     type: DWORD
+
+if this value is set to a non-zero value the integration will only load in windows explorer
+
+     HKCU\Software\TortoiseSI\DebugDllLocation
+     HKCU\Software\TortoiseSI\DebugDll32Location
+     type: Unicode nul terminated string
+
+if this value is exists then it is assumed to be the location of (the 64 bit and 32 bit) the TortoiseSI.dll. Useful when debugging local builds.
+
+     HKCU\Software\TortoiseSI\IntegrationPoint
+     type: DWORD
+
+If set this is assumed to be the port on localhost of the local PTC Integrity client we want the integration to connect to.
+
+     HKCU\Software\TortoiseSI\DebugLogging
+     type: DWORD
+
+if this value is set to a non-zero value the integration will produce a lot more logging to the Windows Application log
