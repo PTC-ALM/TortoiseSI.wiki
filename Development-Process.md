@@ -2,11 +2,15 @@
 
 Issues can be posted by any collaborator (member of the TortoiseSI team). New issues that have not been categorized will be triaged in the regular backlog refinement sessions, and will have appropriate labels added.
 
+# Milestones
+
+Each issue will be "committed" to a sprint milestone. Issues that haven't been completed by the end of their committed sprint will be moved to the next sprint. Each sprint is one week long, ending on Thursdays. To be included in the weekly sprint reviews, please contact alm-oss@ptc.com.
+
 # Labels
 
 ## needs docs
 
-This label will apply to any item (open or closed) that should be documented in the HTML user documentation.
+This label will apply to any item (open or closed) that should be documented in the HTML user documentation. After documentation is in place, the label should be removed.
 
 ## needs verification
 
