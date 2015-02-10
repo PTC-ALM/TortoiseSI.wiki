@@ -10,7 +10,7 @@ Each issue will be "committed" to a sprint milestone. Issues that haven't been c
 
 ## needs docs
 
-This label will apply to any item (open or closed) that should be documented in the HTML user documentation. After documentation is in place, the label should be removed.
+This label will apply to any item (open or closed) that should be documented in the HTML user documentation. After documentation is in place, the label should be removed. If the documentation needs verificaation, the "needs verification" label should be added.
 
 ## needs verification
 
