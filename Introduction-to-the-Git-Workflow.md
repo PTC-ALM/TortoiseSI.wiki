@@ -15,15 +15,18 @@ Optional:
 ## Git Local Repository Setup
 Note: these instructions presume that the command-line (Git Bash) is being used. Doing the same operations in the GUI tool of your choice should be fairly straight-forward.
 
-1. If you do not have a local repository setup for you to work on, you will need to fork the PTC-ALM/TortoiseSI repository to your own repository. 
+1. If you do not have a local repository setup to work on and you do not have the "Collaborator" permissions on PTC-ALM/TortoiseSI, you will need to fork the PTC-ALM/TortoiseSI repository to your own repository. 
 On the PTC-ALM/TortoiseSI GitHub page, click the “Fork” button on the top right and fork this to your local repository i.e. select @\<your user name\> when asked where to fork this repository. You should now see <your user name>/TortoiseSI in GitHub.
+If you are a "Collaborator" for PTC-ALM/TortoiseSI, you do not need to fork the repo since you have the permissions to push directly to PTC-ALM/TortoiseSI. In this case, skip to step 2.
 2. Create a directory for your local git repositories, say in D:/git, referred to as your top-level git directory.
-3. Get the clone URL from GitHub on your \<your user name\>/TortoiseSI GitHub page).
+3. If you are not a collaborator, copy the clone URL from GitHub on your \<your user name\>/TortoiseSI GitHub page. If you are a collaborator, copy the clone URL from the PTC-ALM/TortoiseSI GitHub page.
 4. Open Git Bash and navigate to your top-level git directory and enter the following to clone the repository to D:/git/TortoiseSI:
 
     `git fork <clone url>`
 
-5. Now you must configure remotes for your forked TortoiseSI repository. Currently ‘origin’ points to  <your user name>/TortoiseSI, as shown by the output of this command:
+where <clone url> is the clone URL copied in step 3. 
+
+5. Now if you forked the TortoiseSI repository in step 1, you should configure remotes for your forked TortoiseSI repository. Otherwise, you can skip this step. Currently ‘origin’ points to  <your user name>/TortoiseSI, as shown by the output of this command:
 
     `<localuser>@<machine name> /d/git/TortoiseSI (master)`
 
