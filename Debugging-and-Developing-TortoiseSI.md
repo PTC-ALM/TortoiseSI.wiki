@@ -1,4 +1,4 @@
-## Requirements
+## Building Requirements
 1. You will need Visual Studio 2013 either Professional Edition or Community Edition.
 2. Once you've installed Visual Studio you'll need to install Wix Toolset. You can find the install in Visual Studio, via the menu item Tools -> Extensions and Updates
 
