@@ -1,0 +1,9 @@
+## Initial setup
+1. Install a current version of TortoiseSI to get all the registry keys
+2. Set the DebugDllLocation and DebugDll32Location registry values (in the registry as noted in [[Registry Keys Used by TortoiseSI]]) to the locations of the debug versions of the TortoiseSI dlls you build
+3. You will likely also want to set the LoadDllOnlyInExplorer registry values (in the registry as noted in [[Registry Keys Used by TortoiseSI]]) to avoid your debug dll being loaded by other processes
+
+## Every time you rebuild the dlls
+1. You will need to kill any explorer.exe process
+2. build the dlls
+3. restart explorer or start explorer with the debugger attached
