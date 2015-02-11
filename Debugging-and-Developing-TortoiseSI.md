@@ -1,4 +1,8 @@
-## Initial Setup
+## Requirements
+1. You will need Visual Studio 2013 either Professional Edition or Community Edition.
+2. Once you've installed Visual Studio you'll need to install Wix Toolset. You can find the install in Visual Studio, via the menu item Tools -> Extensions and Updates
+
+## Initial Debug Setup
 1. Install a current version of TortoiseSI to get all the registry keys
 2. Set the DebugDllLocation and DebugDll32Location registry values (in the registry as noted in [[Registry Keys Used by TortoiseSI]]) to the locations of the debug versions of the TortoiseSI dlls you build. DebugDllLocation is for the location of the 64 bit dll, and DebugDll32Location is for the location of the 32 bit dll.
 3. You will likely also want to set the LoadDllOnlyInExplorer registry values (in the registry as noted in [[Registry Keys Used by TortoiseSI]]) to avoid your debug dll being loaded by other processes.
