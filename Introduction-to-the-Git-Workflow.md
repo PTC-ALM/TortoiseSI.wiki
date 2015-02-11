@@ -22,7 +22,7 @@ If you are a "Collaborator" for PTC-ALM/TortoiseSI, you do not need to fork the 
 3. If you are not a collaborator, copy the clone URL from GitHub on your \<your user name\>/TortoiseSI GitHub page. If you are a collaborator, copy the clone URL from the PTC-ALM/TortoiseSI GitHub page.
 4. Open Git Bash and navigate to your top-level git directory and enter the following to clone the repository to D:/git/TortoiseSI:
 
-    `git fork <clone url>`
+    `git clone <clone url>`
 
 where <clone url> is the clone URL copied in step 3. 
 
