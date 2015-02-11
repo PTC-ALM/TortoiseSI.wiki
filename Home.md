@@ -8,4 +8,4 @@ User documentation will ultimately be hosted on tortoisesi.org
 
 [[Registry Keys Used by TortoiseSI]]
 
-[[Debugging and Developing TortoiseSI]]
+[[Building and Debugging TortoiseSI]]
