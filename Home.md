@@ -7,3 +7,5 @@ User documentation will ultimately be hosted on tortoisesi.org
 [[Introduction to the Git Workflow]]
 
 [[Registry Keys Used by TortoiseSI]]
+
+[[Debugging and Developing TortoiseSI]]
