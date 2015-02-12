@@ -11,3 +11,6 @@
 1. You will need to kill any explorer.exe process
 2. build the dlls
 3. restart explorer or start explorer with the debugger attached
+
+## Continuous Builds
+Pull requests and merges into the master branch are build automatically on (appveyor)[https://ci.appveyor.com/project/PTC-ALM/tortoisesi/history]
