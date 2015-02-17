@@ -9,7 +9,7 @@ if this value is set to a non-zero value the integration will only load in windo
      HKCU\Software\TortoiseSI\DebugDll32Location
      type: Unicode nul terminated string
 
-if this value is exists then it is assumed to be the location of (the 64 bit and 32 bit) the TortoiseSI.dll. Useful when debugging local builds.
+if this value exists then it is assumed to be the location of (the 64 bit and 32 bit) the TortoiseSI.dll. Useful when debugging local builds.
 
      HKCU\Software\TortoiseSI\IntegrationPoint
      type: DWORD
