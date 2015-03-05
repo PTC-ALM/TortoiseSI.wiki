@@ -4,6 +4,8 @@ This documentation is written for users who have knowledge of source control sys
 
 More advanced Git users may have more optimal workflow practices, and may deviate from these steps as appropriate.
 
+The official Git documentation can be found [here](http://git-scm.com/doc).
+
 ## Microsoft Explorer Integration Git Install and Setup
 Required: 
 - [Git](http://git-scm.com/downloads) - make sure you have Git Bash and Git GUI
