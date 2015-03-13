@@ -24,4 +24,4 @@ If this value is set to a non-zero value the integration will produce a lot more
      HKCU\Software\TortoiseSI\DebugLanguageID
      type: DWORD
 
-If this value is set to a valid locale ID, the corresponding language localized .dll will be loaded. This assumes the appropriate language pack has been installed. The list of valid locale IDs can be found under the column "LCID Dec here: http://www.microsoft.com/globaldev/reference/lcid-all.mspx.
+If this value is set to a valid locale ID, the corresponding language localized .dll will be loaded. This assumes the appropriate language pack has been installed. The list of valid locale IDs can be found under the column "LCID Dec" here: http://www.microsoft.com/globaldev/reference/lcid-all.mspx.
