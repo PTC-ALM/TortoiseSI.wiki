@@ -19,4 +19,9 @@ If set this is assumed to be the port on localhost of the local PTC Integrity cl
      HKCU\Software\TortoiseSI\DebugLogging
      type: DWORD
 
-if this value is set to a non-zero value the integration will produce a lot more logging to the Windows Application log
+If this value is set to a non-zero value the integration will produce a lot more logging to the Windows Application log
+
+     HKCU\Software\TortoiseSI\DebugLanguageID
+     type: DWORD
+
+If this value is set to a valid language ID, the corresponding language localized .dll will be loaded. This assumes the appropriate language pack has been installed.
