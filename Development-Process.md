@@ -4,7 +4,7 @@ Issues can be posted by any collaborator (member of the TortoiseSI team). New is
 
 # Milestones
 
-Each issue should be "committed" to a sprint milestone. Issues that haven't been completed by the end of their committed sprint will be moved to the next sprint. Each sprint is one week long, ending on Thursdays. To be included in the weekly sprint reviews, please contact alm-oss@ptc.com.
+Each issue should be assigned to a release milestone. For the alpha release, we're looking to provide ways to address the fundamental use cases of a developer working in windows explorer. The solutions may not be ideal, but the use cases are supported. For the beta release, we'd like to provide "ideal" solutions to at least one of these use cases - the submission of changes.  For the 1.0 release (date TBD), we will have all supporting infrastructure in place, including translations, documentation, and support agreements.
 
 # Labels
 
