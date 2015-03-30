@@ -1,4 +1,4 @@
-Here are some registry keys used by the TortoiseSI integration and what they do:
+Here are some registry keys used by the TortoiseSI integration and what they do. Note that since these are developer-specific registry keys, they will need to be created and configured manually:
 
      HKCU\Software\TortoiseSI\LoadDllOnlyInExplorer
      type: DWORD
