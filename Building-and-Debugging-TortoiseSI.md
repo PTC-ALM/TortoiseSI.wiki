@@ -8,7 +8,7 @@
 3. Set the DebugDllLocation and DebugDll32Location registry values (in the registry as noted in [[Registry Keys Used by TortoiseSI]]) to the locations of the debug versions of the TortoiseSI dlls you build. DebugDllLocation is for the location of the 64 bit dll, and DebugDll32Location is for the location of the 32 bit dll.
 4. You will likely also want to set the LoadDllOnlyInExplorer registry values (in the registry as noted in [[Registry Keys Used by TortoiseSI]]) to avoid your debug dll being loaded by other processes.
 
-## Every time you rebuild the dlls
+## Every Time You Rebuild the dlls
 1. You will need to kill any explorer.exe process.
 2. Build the dlls.
 3. Restart explorer or start explorer with the debugger attached.
