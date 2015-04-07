@@ -6,7 +6,7 @@ User documentation is hosted on the [TortoiseSI GitHub project page](https://ptc
 
 [[Introduction to the Git Workflow]]
 
-
+[[Installing TortoiseSI & Language Packs]]
 
 [[Registry Keys Used by TortoiseSI]]
 
