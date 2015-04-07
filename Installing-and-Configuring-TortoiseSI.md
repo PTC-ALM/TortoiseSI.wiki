@@ -4,7 +4,7 @@
 * TortoiseSI only supports files located on fixed local drives. Optical drives, network drives, and mass storage devices are not supported.
 
 **Download a TortoiseSI Build**
-In a browser, navigate to [AppVeyor](https://ci.appveyor.com/project/PTC-ALM/tortoisesi).
+    In a browser, navigate to [AppVeyor](https://ci.appveyor.com/project/PTC-ALM/tortoisesi).
 Click **Latest Build** to download the latest TortoiseSI release build. You can also click **History** to download a previous build.
 Click the applicable OS platform link.
 Click the **Artifacts** option.
