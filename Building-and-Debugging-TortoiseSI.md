@@ -14,4 +14,4 @@
 3. Restart explorer or start explorer with the debugger attached.
 
 ## Continuous Builds
-Pull requests and merges into the master branch are built automatically on [appveyor](https://ci.appveyor.com/project/PTC-ALM/tortoisesi/history)
+Pull requests and merges into the master branch are built automatically on [appveyor](https://ci.appveyor.com/project/PTC-ALM/tortoisesi/history).
