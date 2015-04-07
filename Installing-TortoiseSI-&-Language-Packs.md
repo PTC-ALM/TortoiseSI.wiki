@@ -1,9 +1,9 @@
-**TortoiseSI Installation Prerequisites**
+## TortoiseSI Installation Prerequisites
 * A PTC Integrity 10.7 Client is required.
 * Microsoft Windows 7 is supported.
 * TortoiseSI only supports files located on fixed local drives. Optical drives, network drives, and mass storage devices are not supported.
 
-**Download a TortoiseSI Build**
+## Download a TortoiseSI Build
 
 1. In a browser, navigate to [AppVeyor](https://ci.appveyor.com/project/PTC-ALM/tortoisesi).
 1. Click **Latest Build** or click **History** to download a previous build.
@@ -12,12 +12,12 @@
 1. Click to download the MSI file.
 1. Run the downloaded TortoiseSI MSI installer.
 
-**Updating TortoiseSI**
+## Updating TortoiseSI
 
 You can install a newer build version of TortoiseSI directly on top of your existing installation. 
 You do not need to uninstall your current TortoiseSI application first.
 
-**Installing Language Packs**
+## Installing Language Packs
 
 TortoiseSI may be available in additional languages as an MSI language pack installer file.
 TortoiseSI uses the appropriate language pack for the configured Windows Display Language when installed and available.  
