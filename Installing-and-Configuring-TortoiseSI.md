@@ -5,11 +5,11 @@
 
 **Download a TortoiseSI Build**
 1. In a browser, navigate to [AppVeyor](https://ci.appveyor.com/project/PTC-ALM/tortoisesi).
-1. Click **Latest Build** to download the latest TortoiseSI release build. You can also click **History** to download a previous build.
-1. Click the applicable OS platform link.
-1. Click the **Artifacts** option.
-1. Click to download the MSI file you want to install.
-1. Run the downloaded TortoiseSI MSI installer and proceed through the Setup Wizard.
+2. Click **Latest Build** to download the latest TortoiseSI release build. You can also click **History** to download a previous build.
+3. Click the applicable OS platform link.
+4. Click the **Artifacts** option.
+5. Click to download the MSI file you want to install.
+6. Run the downloaded TortoiseSI MSI installer and proceed through the Setup Wizard.
 
 **Updating TortoiseSI**
 You can install a newer build version of TortoiseSI directly on top of your existing installation. 
