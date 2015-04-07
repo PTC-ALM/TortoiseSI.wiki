@@ -12,10 +12,12 @@
 * Run the downloaded TortoiseSI MSI installer and proceed through the Setup Wizard.
 
 **Updating TortoiseSI**
+
 You can install a newer build version of TortoiseSI directly on top of your existing installation. 
 You do not need to uninstall your current TortoiseSI application first.
 
 **Installing Language Packs**
+
 TortoiseSI may be available in additional languages as an MSI language pack installer file.
 TortoiseSI uses the appropriate language pack for the configured Windows Display Language when installed and available.  
 
@@ -24,6 +26,7 @@ Notes:
 * Non-translated strings always default to English strings in the TortoiseSI interface.
 
 To download and install TortoiseSI language packs:
+
 1. Ensure that you install the English TortoiseSI application first before attempting to install an available language pack. 
 1. Download the language pack you want to install from [AppVeyor](https://ci.appveyor.com/project/PTC-ALM/tortoisesi).
 1. Run the language pack installer and navigate through the Setup Wizard. 
