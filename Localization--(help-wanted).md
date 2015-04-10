@@ -6,7 +6,7 @@ For open issues, this indicates an expectation that translations are going to be
 
 ## Providing Translations
 
-# General
+### General
 
 The TortoiseSI project uses gettext PO (portable object) files for its
 translation. PO files are plain text, so you can even translate using a
@@ -18,7 +18,7 @@ or lokalize (http://userbase.kde.org/Lokalize) on Linux.
 
 This description assumes that you use poEdit.
 
-# Implementing a new language
+### Implementing a new language
 
 If you want to implement a new language for TortoiseSI do the following.
 
@@ -73,7 +73,7 @@ If you want to implement a new language for TortoiseSI do the following.
 
 6) Create a pull request with Tortoise_xx.po on the TortoiseSI GitHub.
 
-# Adding to an existing translation
+### Adding to an existing translation
 
 1) Tortoise.pot and the Tortoise_xx.po you want to improve
 
@@ -88,31 +88,22 @@ If you want to implement a new language for TortoiseSI do the following.
 
 5) Translate what you can and create a pull request on the TortoiseSI GitHub containing the updated PO file.
 
-# What now?
+### What now?
 
 That's all you have to do. We'll take care of creating the resource dlls
 and installers for the different language packs.
 
-## Building your own dlls
+### Building your own dlls
 
-Building your own dlls
-----------------------
 If you want to test the translations you made yourself, before you release
 them, you need four things:
 
-#The Below is tortoiseGIT document. 
-
-- The "raw" resource dlls for your version of TortoiseGIT. Other dlls
-  won't work. Take a look at:
-  TO BE DONE
-  and pick your language dlls e.g. Languages_1.0.8.zip for TortoiseSVN 1.0.8.
-- The pot file for your version of TortoiseGIT e.g:
-  http://tortoisesvn.tigris.org/svn/tortoisesvn/tags/version_1.0.8/...
-- Any po file for your language. Either pick one from tags or the latest
-  po file from trunk
+- The "raw" resource dlls for your version of TortoiseSI. Other dlls
+  won't work. These can be copied from your Languages folder in the TortoiseSI installation (assuming you installed the appropriate language pack).
+- The pot file for your version of TortoiseSI
+- Any po file for your language. Pick the latest po file from trunk
 - The ResText utility that is used to insert the data from the po file
-  into your resource dlls:
-  http://code.google.com/p/tortoisesvn/downloads/list
+  into your resource dlls. Note this can be built from src using the Release configuration
 
 Once you finished your installation, you run:
 
