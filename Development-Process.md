@@ -4,11 +4,11 @@ Issues can be posted by any collaborator (member of the TortoiseSI team). New is
 
 ## Milestones
 
-Each issue should be assigned to a release milestone. For the alpha release, we're looking to provide ways to address the fundamental use cases of a developer working in windows explorer. The solutions may not be ideal, but the use cases are supported. 
+Each issue should be assigned to a release milestone. For the alpha release, the integration provides ways to address the fundamental use cases of a developer working in Windows Explorer. The workflows may not be ideal, but the use cases are supported. 
 
-For the beta release, we'd like to provide "ideal" solutions to at least one of these use cases, including the ability to submit changes to the repository.  
+For the beta release, we'd like to resolve some of the outstanding known issues, and provide "ideal" solutions to at least one of these use cases, such as the ability to submit changes to the repository.  
 
-For the 1.0 release, we will have all supporting infrastructure in place, including translations, documentation, and support agreements.
+For the 1.0 release, we will have all supporting infrastructure in place, including initial translations, documentation, and support agreements.
 
 ## Labels
 
