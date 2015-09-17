@@ -31,6 +31,6 @@ If this value is set to a valid locale ID, the corresponding language localized 
 
 An error dialog appears if the integration encounters a communication error with the client:
 
-![TortoiseSI Client Communication Error](D:\Temp\TortoiseSICommunicationError.jpg)
+![TortoiseSI Client Communication Error](https://cloud.githubusercontent.com/assets/6186615/9944387/042ee0c6-5d55-11e5-938a-440f5e281525.jpg)
 
 This may occur if the Integrity client is uninstalled after TortoiseSI has been loaded in Windows Explorer. The communication error will appear repeatedly as TortoiseSI attempts to establish a connection to the client. The user has the ability to suppress this error dialog by selecting "In the future, do not show me this dialog box". If this option is selected, the above registry entry is created indicating that this error should not appear in the future. Delete this registry entry to enable the error dialog. 
