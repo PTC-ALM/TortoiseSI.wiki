@@ -1,6 +1,6 @@
 ## TortoiseSI Installation Prerequisites
-* A PTC Integrity 10.7 Client is required.
-* Microsoft Windows 7 is supported.
+* A PTC Integrity 10.7 or 10.8 Client is required.
+* TortoiseSI supports all Windows operating systems that are supported by the Integrity client in 10.7 and 10.8. See [Integrity Product Platforms](http://www.ptc.com/view?im_dbkey=142571) on the [PTC - Integrity Support](http://www.ptc.com/support/integrity) site for a complete list.
 * TortoiseSI only supports files located on fixed local drives. Optical drives, network drives, and mass storage devices are not supported.
 
 ## Download a TortoiseSI Build
