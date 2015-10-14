@@ -4,11 +4,9 @@ Issues can be posted by any collaborator (member of the TortoiseSI team). New is
 
 ## Milestones
 
-Each issue should be assigned to a release milestone. For the alpha release, the integration provides ways to address the fundamental use cases of a developer working in Windows Explorer. The workflows may not be ideal, but the use cases are supported. 
+Each issue should be assigned to a release milestone. In the 1.0 release, the integration provides ways to address the fundamental use cases of a developer working in Windows Explorer. The workflows may not be ideal, but the use cases are supported. A 1.x release stream will be allow for minor bug fixes and small features.
 
-For the beta release, we'd like to resolve some of the outstanding known issues, and provide "ideal" solutions to at least one of these use cases, such as the ability to submit changes to the repository.  
-
-For the 1.0 release, we will have all supporting infrastructure in place, including initial translations, documentation, and support agreements.
+The intention is for the 2.0 release to include a Windows dialog for submitting changes. 1.0 uses the Integrity client's Working File Changes view, which was introduced in Integrity Lifecycle Manager 10.7. 2.0 may also include some level of folder status indications.
 
 ## Labels
 
